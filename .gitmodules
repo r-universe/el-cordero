@@ -8,6 +8,9 @@
 [submodule "evacpath"]
 	path = evacpath
 	url = https://github.com/el-cordero/evacpath
+[submodule "hydromeso"]
+	path = hydromeso
+	url = https://github.com/el-cordero/hydromeso
 [submodule "pointcoral"]
 	path = pointcoral
 	url = https://github.com/el-cordero/pointcoral
